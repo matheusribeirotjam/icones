@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Meu Gabinete</title>
+
+<!-- Esta página existe por um motivo só: emprestar o ícone.
+     O Apps Script serve a plataforma dentro de uma página do Google, e o
+     <head> que o iPhone lê ao adicionar à tela de início é o do Google —
+     onde não dá para colocar a tag apple-touch-icon. Aqui dá.
+     A plataforma inteira carrega no quadro abaixo, em tela cheia. -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Meu Gabinete">
+<meta name="theme-color" content="#22403C">
+
+<link rel="apple-touch-icon" href="meu-gabinete-1024.png">
+<link rel="apple-touch-icon" sizes="180x180" href="meu-gabinete-1024.png">
+<link rel="apple-touch-icon" sizes="167x167" href="meu-gabinete-1024.png">
+<link rel="apple-touch-icon" sizes="152x152" href="meu-gabinete-1024.png">
+<link rel="icon" type="image/png" href="meu-gabinete-1024.png">
+
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; width: 100%;
+    overflow: hidden; background: #22403C;
+  }
+  iframe {
+    display: block; border: 0;
+    width: 100%; height: 100%;
+  }
+  /* Recado que só aparece se o quadro não carregar — login barrado, por
+     exemplo. Fica atrás do quadro; se a plataforma abrir, ninguém vê. */
+  #recado {
+    position: fixed; inset: 0; z-index: -1;
+    display: flex; align-items: center; justify-content: center;
+    padding: 32px; text-align: center; color: #F6F3EA;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+    font-size: 17px; line-height: 1.5;
+  }
+  #recado a { color: #C98A5E; }
+</style>
+</head>
+<body>
+
+<div id="recado">
+  <div>
+    Se a plataforma não abrir aqui, use o endereço direto:<br><br>
+    <a href="https://script.google.com/a/macros/tjam.jus.br/s/AKfycbwwohXlnVpmqePpv4CafRYwumLLWrC1mq6cJY6GruLXhfhg8v3gB2Yba9KhkpsGgUKagA/exec">abrir a plataforma</a>
+  </div>
+</div>
+
+<iframe
+  src="https://script.google.com/a/macros/tjam.jus.br/s/AKfycbwwohXlnVpmqePpv4CafRYwumLLWrC1mq6cJY6GruLXhfhg8v3gB2Yba9KhkpsGgUKagA/exec"
+  title="Plataforma Meu Gabinete"
+  allow="clipboard-write; clipboard-read"></iframe>
+
+</body>
+</html>
